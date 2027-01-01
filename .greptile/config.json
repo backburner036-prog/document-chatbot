@@ -1,0 +1,22 @@
+{
+  "strictness": 2,
+  "commentTypes": ["logic", "syntax"],
+  "statusCheck": true,
+  "rules": [
+    {
+      "id": "citations-and-refusal",
+      "rule": "Answers must stay extractive with citations and refuse when the documents do not contain the answer; flag any change that lets the bot invent prices, policies, or facts.",
+      "severity": "high"
+    },
+    {
+      "id": "no-secrets",
+      "rule": "Flag any credential, private key, wallet seed, or personal data added to the repository. Demo data must stay fictional.",
+      "severity": "high"
+    },
+    {
+      "id": "honest-eval",
+      "rule": "Eval numbers in README/eval.md must match the demo question set actually run; flag inflated accuracy or coverage claims.",
+      "severity": "medium"
+    }
+  ]
+}
