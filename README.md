@@ -3,6 +3,8 @@
 Built by AKAS — Aksara Labs (https://aksaralabs.xyz).
 
 [![CI](https://github.com/backburner036-prog/document-chatbot/actions/workflows/ci.yml/badge.svg)](https://github.com/backburner036-prog/document-chatbot/actions/workflows/ci.yml)
+[![Quality Gate](https://sonarcloud.io/api/project_badges/measure?project=aksara-labs_document-chatbot&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=aksara-labs_document-chatbot)
+[![Coverage](https://codecov.io/gh/backburner036-prog/document-chatbot/graph/badge.svg)](https://codecov.io/gh/backburner036-prog/document-chatbot)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Tests: 20](https://img.shields.io/badge/tests-20%20passing-brightgreen.svg)](tests/test_ragbot.py)
