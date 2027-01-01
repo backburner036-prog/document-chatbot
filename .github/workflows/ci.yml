@@ -1,0 +1,23 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Run tests
+        run: python -m unittest discover -s tests -v
+      - name: Eval smoke (40 demo questions)
+        run: |
+          python -m ragbot.cli ingest demo/docs demo/arunika-price-list.pdf -o /tmp/index.json
+          python -m ragbot.cli eval --index /tmp/index.json --questions demo/questions.json --out /tmp/eval.md
+          grep -E "citation|refusal" -i /tmp/eval.md | head -5

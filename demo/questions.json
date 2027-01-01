@@ -1,0 +1,261 @@
+[
+ {
+  "expect_keywords": [
+   "349000"
+  ],
+  "expect_source": "batik-catalog.md",
+  "question": "How much does the Mega Mendung scarf cost?"
+ },
+ {
+  "expect_keywords": [
+   "XL"
+  ],
+  "expect_source": "batik-catalog.md",
+  "question": "What sizes is the Parang shirt available in?"
+ },
+ {
+  "expect_keywords": [
+   "14 inch"
+  ],
+  "expect_source": "batik-catalog.md",
+  "question": "Does the Kawung tote bag fit a laptop?"
+ },
+ {
+  "expect_keywords": [
+   "cold water"
+  ],
+  "expect_source": "batik-catalog.md",
+  "question": "How should I wash batik, cold water or hot?"
+ },
+ {
+  "expect_keywords": [
+   "185000"
+  ],
+  "expect_source": "coffee-wholesale.md",
+  "question": "What is the Gayo arabica wholesale price per kilogram?"
+ },
+ {
+  "expect_keywords": [
+   "dark chocolate"
+  ],
+  "expect_source": "coffee-wholesale.md",
+  "question": "What flavor notes do Toraja arabica beans have?"
+ },
+ {
+  "expect_keywords": [
+   "25 kilograms"
+  ],
+  "expect_source": "coffee-wholesale.md",
+  "question": "What is the minimum order for Lampung robusta?"
+ },
+ {
+  "expect_keywords": [
+   "five percent"
+  ],
+  "expect_source": "coffee-wholesale.md",
+  "question": "What discount do robusta orders above 100 kilograms receive?"
+ },
+ {
+  "expect_keywords": [
+   "Tuesday"
+  ],
+  "expect_source": "coffee-wholesale.md",
+  "question": "On which days do you roast coffee, Tuesday and Friday?"
+ },
+ {
+  "expect_keywords": [
+   "seven days"
+  ],
+  "expect_source": "coffee-wholesale.md",
+  "question": "How much lead time do custom roast profiles need?"
+ },
+ {
+  "expect_keywords": [
+   "75000"
+  ],
+  "expect_source": "coffee-wholesale.md",
+  "question": "How much does the wholesale sample pack cost?"
+ },
+ {
+  "expect_keywords": [
+   "500000"
+  ],
+  "expect_source": "shop-policies.md",
+  "question": "Free domestic shipping applies to orders above how much?"
+ },
+ {
+  "expect_keywords": [
+   "14 days"
+  ],
+  "expect_source": "shop-policies.md",
+  "question": "Within how many days can customers return unused items?"
+ },
+ {
+  "expect_keywords": [
+   "seven business days"
+  ],
+  "expect_source": "shop-policies.md",
+  "question": "How fast are refunds processed after a return arrives?"
+ },
+ {
+  "expect_keywords": [
+   "QRIS"
+  ],
+  "expect_source": "shop-policies.md",
+  "question": "Do you accept QRIS payment?"
+ },
+ {
+  "expect_keywords": [
+   "eight"
+  ],
+  "expect_source": "shop-policies.md",
+  "question": "What time does the gallery close in the evening?"
+ },
+ {
+  "expect_refusal": true,
+  "question": "How much is rocket shipping to a Mars colony?"
+ },
+ {
+  "expect_refusal": true,
+  "question": "What salary and stock options does the chief executive receive?"
+ },
+ {
+  "expect_refusal": true,
+  "question": "Which bitcoin wallet address should I send cryptocurrency to?"
+ },
+ {
+  "expect_refusal": true,
+  "question": "Will rain fall tomorrow according to the weather forecast?"
+ },
+ {
+  "question": "How much does the Arunika gift wrapping service cost per box?",
+  "expect_source": "arunika-price-list.pdf",
+  "expect_keywords": [
+   "15000",
+   "page 1"
+  ]
+ },
+ {
+  "question": "What does the Arunika workshop tour ticket cost per person?",
+  "expect_source": "arunika-price-list.pdf",
+  "expect_keywords": [
+   "85000",
+   "page 2"
+  ]
+ },
+ {
+  "question": "Do you offer drone delivery to the moon?",
+  "expect_refusal": true
+ },
+ {
+  "question": "Berapa harga syal motif awan biru dari Cirebon?",
+  "expect_source": "batik-catalog.md",
+  "expect_keywords": [
+   "349000"
+  ]
+ },
+ {
+  "question": "Kemeja motif diagonal dari Solo tersedia ukuran apa saja?",
+  "expect_source": "batik-catalog.md",
+  "expect_keywords": [
+   "XL"
+  ]
+ },
+ {
+  "question": "Batik dicuci pakai air dingin atau air panas?",
+  "expect_source": "batik-catalog.md",
+  "expect_keywords": [
+   "cold water"
+  ]
+ },
+ {
+  "question": "Harga grosir kopi Gayo per kilo berapa?",
+  "expect_source": "coffee-wholesale.md",
+  "expect_keywords": [
+   "185000"
+  ]
+ },
+ {
+  "question": "Kopi Toraja rasanya seperti cokelat dan rempah?",
+  "expect_source": "coffee-wholesale.md",
+  "expect_keywords": [
+   "dark chocolate"
+  ]
+ },
+ {
+  "question": "Pesan robusta Lampung paling sedikit berapa kilo?",
+  "expect_source": "coffee-wholesale.md",
+  "expect_keywords": [
+   "25 kilograms"
+  ]
+ },
+ {
+  "question": "Diskon berapa kalau beli robusta di atas seratus kilo?",
+  "expect_source": "coffee-wholesale.md",
+  "expect_keywords": [
+   "five percent"
+  ]
+ },
+ {
+  "question": "Ongkir gratis untuk belanja di atas berapa?",
+  "expect_source": "shop-policies.md",
+  "expect_keywords": [
+   "500000"
+  ]
+ },
+ {
+  "question": "Barang belum dipakai bisa diretur dalam berapa hari?",
+  "expect_source": "shop-policies.md",
+  "expect_keywords": [
+   "14 days"
+  ]
+ },
+ {
+  "question": "Pembayaran bisa pakai QRIS tidak?",
+  "expect_source": "shop-policies.md",
+  "expect_keywords": [
+   "QRIS"
+  ]
+ },
+ {
+  "question": "Galeri tutup jam berapa malam hari?",
+  "expect_source": "shop-policies.md",
+  "expect_keywords": [
+   "eight"
+  ]
+ },
+ {
+  "question": "Tiket tur lokakarya harganya berapa per orang?",
+  "expect_source": "arunika-price-list.pdf",
+  "expect_keywords": [
+   "85000",
+   "page 2"
+  ]
+ },
+ {
+  "question": "How much money for the indigo cloud scarf?",
+  "expect_source": "batik-catalog.md",
+  "expect_keywords": [
+   "349000"
+  ]
+ },
+ {
+  "question": "Kapan kopi disangrai setiap minggu?",
+  "expect_source": "coffee-wholesale.md",
+  "expect_keywords": [
+   "Tuesday"
+  ]
+ },
+ {
+  "question": "Apakah syal Mega Mendung bergaransi seumur hidup?",
+  "expect_refusal": true
+ },
+ {
+  "question": "Ada diskon khusus untuk pelajar dan mahasiswa?",
+  "expect_refusal": true
+ },
+ {
+  "question": "Pembayaran bisa dicicil pakai kartu kredit selama 12 bulan?",
+  "expect_refusal": true
+ }
+]

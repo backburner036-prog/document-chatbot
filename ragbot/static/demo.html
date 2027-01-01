@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arunika — document chatbot demo</title>
+<style>
+  body { font: 16px/1.55 system-ui, sans-serif; margin: 0; color: #1c1917;
+         background: #faf7f2; }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 20px 96px; }
+  h1 { font-size: 28px; margin-bottom: 8px; }
+  code { background: #efe7db; padding: 1px 6px; border-radius: 6px; }
+  li { margin: 6px 0; }
+  @media (max-width: 560px) { h1 { font-size: 23px; } main { padding-top: 20px; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Arunika (fictional demo shop)</h1>
+  <p>Tap <strong>Ask Arunika</strong> and try a question. Answers come only
+     from the shop documents — including a text PDF price list — and every
+     answer cites its source. Questions outside the documents are refused,
+     not guessed.</p>
+  <ul>
+    <li><code>How much does the Mega Mendung scarf cost?</code></li>
+    <li><code>How much is the gift wrapping service per box?</code> (from the PDF)</li>
+    <li><code>What does the workshop tour ticket cost?</code> (from the PDF)</li>
+    <li><code>How much is rocket shipping to a Mars colony?</code> (must refuse)</li>
+  </ul>
+</main>
+<script src="/widget.js" data-endpoint="/ask" data-title="Ask Arunika"></script>
+</body>
+</html>
