@@ -3,6 +3,9 @@ on:
   push:
     branches: [main]
   pull_request:
+permissions:
+  contents: read
+  id-token: write
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -16,6 +19,20 @@ jobs:
           python-version: ${{ matrix.python-version }}
       - name: Run tests
         run: python -m unittest discover -s tests -v
+      - name: Coverage (Python 3.12)
+        if: matrix.python-version == '3.12'
+        run: |
+          python -m pip install coverage
+          coverage run --source=ragbot -m unittest discover -s tests
+          coverage xml -o coverage.xml
+          coverage report
+      - name: Upload coverage to Codecov
+        if: matrix.python-version == '3.12'
+        uses: codecov/codecov-action@v5
+        with:
+          files: coverage.xml
+          fail_ci_if_error: false
+          use_oidc: true
       - name: Eval smoke (40 demo questions)
         run: |
           python -m ragbot.cli ingest demo/docs demo/arunika-price-list.pdf -o /tmp/index.json
